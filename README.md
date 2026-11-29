@@ -2,7 +2,7 @@
 
 Daily NEPSE stock screener — auto-ranks Nepal Stock Exchange stocks by undervalued fundamentals and bonus history.
 
-_Last updated: 2026-11-29 00:20 NPT · Source: merolagani.com · 309 companies ranked_
+_Last updated: 2026-11-30 00:42 NPT · Source: merolagani.com · 309 companies ranked_
 
 | Undervalued = P/E and P/BV below sector median | Ratios Summary: Strong = profitable and cheap vs sector |
 
@@ -159,9 +159,9 @@ _Last updated: 2026-11-29 00:20 NPT · Source: merolagani.com · 309 companies r
 | [MANDU](https://merolagani.com/CompanyDetail.aspx?symbol=MANDU)       | Medium           | Hydro Power                  |   880    |             1 |     10    |
 | [MLBBL](https://merolagani.com/CompanyDetail.aspx?symbol=MLBBL)       | Medium           | Microfinance                 |   917.9  |             1 |      9.5  |
 | [SAPIL](https://merolagani.com/CompanyDetail.aspx?symbol=SAPIL)       | Medium           | Manufacturing And Processing |   924    |             1 |     10    |
-| [AVYAN](https://merolagani.com/CompanyDetail.aspx?symbol=AVYAN)       | Medium           | Microfinance                 |   975    |             1 |     -1    |
 | [MLBSL](https://merolagani.com/CompanyDetail.aspx?symbol=MLBSL)       | Medium           | Microfinance                 |   999.9  |             1 |     -1    |
 | [ECL](https://merolagani.com/CompanyDetail.aspx?symbol=ECL)           | Medium           | Manufacturing And Processing |  1000    |             1 |     -1    |
+| [MSLB](https://merolagani.com/CompanyDetail.aspx?symbol=MSLB)         | Medium           | Microfinance                 |  1151    |             1 |      9.5  |
 | [SHLB](https://merolagani.com/CompanyDetail.aspx?symbol=SHLB)         | Medium           | Microfinance                 |  1197    |             1 |     -1    |
 | [GLBSL](https://merolagani.com/CompanyDetail.aspx?symbol=GLBSL)       | Medium           | Microfinance                 |  1345.1  |             1 |      9.5  |
 | [HDL](https://merolagani.com/CompanyDetail.aspx?symbol=HDL)           | Medium           | Manufacturing And Processing |  1345.9  |             1 |     20    |
@@ -215,7 +215,7 @@ _Last updated: 2026-11-29 00:20 NPT · Source: merolagani.com · 309 companies r
 | [MABEL](https://merolagani.com/CompanyDetail.aspx?symbol=MABEL)       | Medium           | Hydro Power                  |   488    |             0 |     -1    |
 | [BJHL](https://merolagani.com/CompanyDetail.aspx?symbol=BJHL)         | Medium           | Hydro Power                  |   500    |             0 |     -1    |
 | [USHL](https://merolagani.com/CompanyDetail.aspx?symbol=USHL)         | Medium           | Hydro Power                  |   500    |             0 |     -1    |
-| [BGWT](https://merolagani.com/CompanyDetail.aspx?symbol=BGWT)         | Medium           | Hydro Power                  |   513.9  |             0 |     14    |
+| [BGWT](https://merolagani.com/CompanyDetail.aspx?symbol=BGWT)         | Medium           | Hydro Power                  |   513.9  |             0 |     12    |
 | [MHL](https://merolagani.com/CompanyDetail.aspx?symbol=MHL)           | Medium           | Hydro Power                  |   525    |             0 |     -1    |
 | [SICL](https://merolagani.com/CompanyDetail.aspx?symbol=SICL)         | Medium           | Non-Life Insurance           |   529    |             0 |      6    |
 | [TTL](https://merolagani.com/CompanyDetail.aspx?symbol=TTL)           | Medium           | Others                       |   530.1  |             0 |     -1    |
@@ -255,9 +255,9 @@ _Last updated: 2026-11-29 00:20 NPT · Source: merolagani.com · 309 companies r
 | [ILBS](https://merolagani.com/CompanyDetail.aspx?symbol=ILBS)         | Medium           | Microfinance                 |   909    |             0 |     -1    |
 | [MLBS](https://merolagani.com/CompanyDetail.aspx?symbol=MLBS)         | Medium           | Microfinance                 |   928    |             0 |     -1    |
 | [GMFBS](https://merolagani.com/CompanyDetail.aspx?symbol=GMFBS)       | Medium           | Microfinance                 |   954.9  |             0 |     19    |
+| [AVYAN](https://merolagani.com/CompanyDetail.aspx?symbol=AVYAN)       | Medium           | Microfinance                 |   975    |             0 |     -1    |
 | [DLBS](https://merolagani.com/CompanyDetail.aspx?symbol=DLBS)         | Medium           | Microfinance                 |   999    |             0 |     -1    |
 | [ALBSL](https://merolagani.com/CompanyDetail.aspx?symbol=ALBSL)       | Medium           | Microfinance                 |  1110    |             0 |      9.5  |
-| [MSLB](https://merolagani.com/CompanyDetail.aspx?symbol=MSLB)         | Medium           | Microfinance                 |  1151    |             0 |      9.5  |
 | [UNLB](https://merolagani.com/CompanyDetail.aspx?symbol=UNLB)         | Medium           | Microfinance                 |  1189    |             0 |     19    |
 | [SYPNL](https://merolagani.com/CompanyDetail.aspx?symbol=SYPNL)       | Medium           | Manufacturing And Processing |  1205    |             0 |     -1    |
 | [SWASTIK](https://merolagani.com/CompanyDetail.aspx?symbol=SWASTIK)   | Medium           | Microfinance                 |  1350    |             0 |     -1    |
