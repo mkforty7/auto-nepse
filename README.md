@@ -2,7 +2,7 @@
 
 Daily NEPSE stock screener — auto-ranks Nepal Stock Exchange stocks by undervalued fundamentals and bonus history.
 
-_Last updated: 2026-12-13 08:13 NPT · Source: merolagani.com · 308 companies ranked_
+_Last updated: 2026-12-14 07:59 NPT · Source: merolagani.com · 308 companies ranked_
 
 | Undervalued = P/E and P/BV below sector median | Ratios Summary: Strong = profitable and cheap vs sector |
 
