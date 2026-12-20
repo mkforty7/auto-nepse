@@ -2,7 +2,7 @@
 
 Daily NEPSE stock screener — auto-ranks Nepal Stock Exchange stocks by undervalued fundamentals and bonus history.
 
-_Last updated: 2026-12-19 21:24 NPT · Source: merolagani.com · 310 companies ranked_
+_Last updated: 2026-12-20 21:39 NPT · Source: merolagani.com · 310 companies ranked_
 
 | Undervalued = P/E and P/BV below sector median | Ratios Summary: Strong = profitable and cheap vs sector |
 
@@ -111,7 +111,7 @@ _Last updated: 2026-12-19 21:24 NPT · Source: merolagani.com · 310 companies r
 | [SADBL](https://merolagani.com/CompanyDetail.aspx?symbol=SADBL)       | Medium           | Development Bank Limited     |   372.6  |             1 |      4    |
 | [RFPL](https://merolagani.com/CompanyDetail.aspx?symbol=RFPL)         | Medium           | Hydro Power                  |   378    |             1 |     10    |
 | [NGPL](https://merolagani.com/CompanyDetail.aspx?symbol=NGPL)         | Medium           | Hydro Power                  |   390    |             1 |      4.75 |
-| [UNHPL](https://merolagani.com/CompanyDetail.aspx?symbol=UNHPL)       | Medium           | Hydro Power                  |   392    |             1 |     -1    |
+| [UNHPL](https://merolagani.com/CompanyDetail.aspx?symbol=UNHPL)       | Medium           | Hydro Power                  |   392    |             1 |      4.5  |
 | [AHL](https://merolagani.com/CompanyDetail.aspx?symbol=AHL)           | Medium           | Hydro Power                  |   395.8  |             1 |     -1    |
 | [SANIMA](https://merolagani.com/CompanyDetail.aspx?symbol=SANIMA)     | Medium           | Commercial Banks             |   406.7  |             1 |     -1    |
 | [SONA](https://merolagani.com/CompanyDetail.aspx?symbol=SONA)         | Medium           | Manufacturing And Processing |   410    |             1 |     -1    |
@@ -259,7 +259,7 @@ _Last updated: 2026-12-19 21:24 NPT · Source: merolagani.com · 310 companies r
 | [DLBS](https://merolagani.com/CompanyDetail.aspx?symbol=DLBS)         | Medium           | Microfinance                 |   930    |             0 |     -1    |
 | [ALBSL](https://merolagani.com/CompanyDetail.aspx?symbol=ALBSL)       | Medium           | Microfinance                 |  1080    |             0 |      4.75 |
 | [UNLB](https://merolagani.com/CompanyDetail.aspx?symbol=UNLB)         | Medium           | Microfinance                 |  1096    |             0 |     19    |
-| [SYPNL](https://merolagani.com/CompanyDetail.aspx?symbol=SYPNL)       | Medium           | Manufacturing And Processing |  1109    |             0 |     -1    |
+| [SYPNL](https://merolagani.com/CompanyDetail.aspx?symbol=SYPNL)       | Medium           | Manufacturing And Processing |  1109    |             0 |      8    |
 | [SWASTIK](https://merolagani.com/CompanyDetail.aspx?symbol=SWASTIK)   | Medium           | Microfinance                 |  1380.1  |             0 |     -1    |
 | [CIT](https://merolagani.com/CompanyDetail.aspx?symbol=CIT)           | Medium           | Investment                   |  1704    |             0 |      5    |
 | [SMB](https://merolagani.com/CompanyDetail.aspx?symbol=SMB)           | Medium           | Microfinance                 |  1742    |             0 |      9.5  |
