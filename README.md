@@ -2,7 +2,7 @@
 
 Daily NEPSE stock screener — auto-ranks Nepal Stock Exchange stocks by undervalued fundamentals and bonus history.
 
-_Last updated: 2026-12-23 23:25 NPT · Source: merolagani.com · 309 companies ranked_
+_Last updated: 2026-12-24 23:14 NPT · Source: merolagani.com · 309 companies ranked_
 
 | Undervalued = P/E and P/BV below sector median | Ratios Summary: Strong = profitable and cheap vs sector |
 
@@ -118,7 +118,7 @@ _Last updated: 2026-12-23 23:25 NPT · Source: merolagani.com · 309 companies r
 | [SANIMA](https://merolagani.com/CompanyDetail.aspx?symbol=SANIMA)     | Medium           | Commercial Banks             |   411.5  |             1 |     -1    |
 | [ALICL](https://merolagani.com/CompanyDetail.aspx?symbol=ALICL)       | Medium           | Life Insurance               |   413    |             1 |      5    |
 | [PRIN](https://merolagani.com/CompanyDetail.aspx?symbol=PRIN)         | Medium           | Non-Life Insurance           |   421.2  |             1 |      8.7  |
-| [CLI](https://merolagani.com/CompanyDetail.aspx?symbol=CLI)           | Medium           | Life Insurance               |   423    |             1 |     -1    |
+| [CLI](https://merolagani.com/CompanyDetail.aspx?symbol=CLI)           | Medium           | Life Insurance               |   423    |             1 |      3    |
 | [RAWA](https://merolagani.com/CompanyDetail.aspx?symbol=RAWA)         | Medium           | Hydro Power                  |   425.8  |             1 |     -1    |
 | [SIFC](https://merolagani.com/CompanyDetail.aspx?symbol=SIFC)         | Medium           | Finance                      |   432    |             1 |     -1    |
 | [CKHL](https://merolagani.com/CompanyDetail.aspx?symbol=CKHL)         | Medium           | Hydro Power                  |   444.1  |             1 |     -1    |
@@ -227,7 +227,7 @@ _Last updated: 2026-12-23 23:25 NPT · Source: merolagani.com · 309 companies r
 | [EDBL](https://merolagani.com/CompanyDetail.aspx?symbol=EDBL)         | Medium           | Development Bank Limited     |   528.5  |             0 |     -1    |
 | [NABBC](https://merolagani.com/CompanyDetail.aspx?symbol=NABBC)       | Medium           | Development Bank Limited     |   533    |             0 |     -1    |
 | [APHL](https://merolagani.com/CompanyDetail.aspx?symbol=APHL)         | Medium           | Hydro Power                  |   534.9  |             0 |     -1    |
-| [NLICL](https://merolagani.com/CompanyDetail.aspx?symbol=NLICL)       | Medium           | Life Insurance               |   550.1  |             0 |      4    |
+| [NLICL](https://merolagani.com/CompanyDetail.aspx?symbol=NLICL)       | Medium           | Life Insurance               |   550.1  |             0 |     14    |
 | [KHPL](https://merolagani.com/CompanyDetail.aspx?symbol=KHPL)         | Medium           | Hydro Power                  |   553    |             0 |     -1    |
 | [RSDC](https://merolagani.com/CompanyDetail.aspx?symbol=RSDC)         | Medium           | Microfinance                 |   563    |             0 |     -1    |
 | [SIPD](https://merolagani.com/CompanyDetail.aspx?symbol=SIPD)         | Medium           | Hydro Power                  |   577.1  |             0 |     -1    |
@@ -301,7 +301,7 @@ _Last updated: 2026-12-23 23:25 NPT · Source: merolagani.com · 309 companies r
 | [BANDIPUR](https://merolagani.com/CompanyDetail.aspx?symbol=BANDIPUR) | Weak             | Hotels And Tourism           |   457    |             0 |     -1    |
 | [DHEL](https://merolagani.com/CompanyDetail.aspx?symbol=DHEL)         | Weak             | Hydro Power                  |   457    |             0 |     -1    |
 | [NFS](https://merolagani.com/CompanyDetail.aspx?symbol=NFS)           | Weak             | Finance                      |   482    |             0 |     22    |
-| [NIL](https://merolagani.com/CompanyDetail.aspx?symbol=NIL)           | Weak             | Non-Life Insurance           |   499    |             0 |      3    |
+| [NIL](https://merolagani.com/CompanyDetail.aspx?symbol=NIL)           | Weak             | Non-Life Insurance           |   499    |             0 |      2    |
 | [HIMSTAR](https://merolagani.com/CompanyDetail.aspx?symbol=HIMSTAR)   | Weak             | Hydro Power                  |   565    |             0 |     -1    |
 | [OMPL](https://merolagani.com/CompanyDetail.aspx?symbol=OMPL)         | Weak             | Manufacturing And Processing |   595    |             0 |     -1    |
 | [SLBSL](https://merolagani.com/CompanyDetail.aspx?symbol=SLBSL)       | Weak             | Microfinance                 |   692.7  |             0 |     -1    |
