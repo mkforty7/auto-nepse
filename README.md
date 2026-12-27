@@ -2,7 +2,7 @@
 
 Daily NEPSE stock screener — auto-ranks Nepal Stock Exchange stocks by undervalued fundamentals and bonus history.
 
-_Last updated: 2026-12-26 22:28 NPT · Source: merolagani.com · 309 companies ranked_
+_Last updated: 2026-12-27 22:55 NPT · Source: merolagani.com · 309 companies ranked_
 
 | Undervalued = P/E and P/BV below sector median | Ratios Summary: Strong = profitable and cheap vs sector |
 
@@ -26,6 +26,7 @@ _Last updated: 2026-12-26 22:28 NPT · Source: merolagani.com · 309 companies r
 | [MBJC](https://merolagani.com/CompanyDetail.aspx?symbol=MBJC)         | Strong           | Hydro Power                  |   328    |             2 |     -1    |
 | [HHL](https://merolagani.com/CompanyDetail.aspx?symbol=HHL)           | Strong           | Hydro Power                  |   329.6  |             2 |     -1    |
 | [MNBBL](https://merolagani.com/CompanyDetail.aspx?symbol=MNBBL)       | Strong           | Development Bank Limited     |   330.5  |             2 |     13.53 |
+| [MLBL](https://merolagani.com/CompanyDetail.aspx?symbol=MLBL)         | Strong           | Development Bank Limited     |   343    |             2 |      3.7  |
 | [PPCL](https://merolagani.com/CompanyDetail.aspx?symbol=PPCL)         | Strong           | Hydro Power                  |   349    |             2 |     -1    |
 | [JBBL](https://merolagani.com/CompanyDetail.aspx?symbol=JBBL)         | Strong           | Development Bank Limited     |   351.5  |             2 |     -1    |
 | [PHCL](https://merolagani.com/CompanyDetail.aspx?symbol=PHCL)         | Strong           | Hydro Power                  |   368.3  |             2 |     -1    |
@@ -104,7 +105,6 @@ _Last updated: 2026-12-26 22:28 NPT · Source: merolagani.com · 309 companies r
 | [DOLTI](https://merolagani.com/CompanyDetail.aspx?symbol=DOLTI)       | Medium           | Hydro Power                  |   321.9  |             1 |     -1    |
 | [UPCL](https://merolagani.com/CompanyDetail.aspx?symbol=UPCL)         | Medium           | Hydro Power                  |   325    |             1 |      9    |
 | [CHCL](https://merolagani.com/CompanyDetail.aspx?symbol=CHCL)         | Medium           | Hydro Power                  |   333    |             1 |      5    |
-| [MLBL](https://merolagani.com/CompanyDetail.aspx?symbol=MLBL)         | Medium           | Development Bank Limited     |   343    |             1 |      3.7  |
 | [SGHC](https://merolagani.com/CompanyDetail.aspx?symbol=SGHC)         | Medium           | Hydro Power                  |   360    |             1 |     -1    |
 | [ADBL](https://merolagani.com/CompanyDetail.aspx?symbol=ADBL)         | Medium           | Commercial Banks             |   362    |             1 |      3.25 |
 | [RFPL](https://merolagani.com/CompanyDetail.aspx?symbol=RFPL)         | Medium           | Hydro Power                  |   368    |             1 |     10    |
@@ -131,7 +131,6 @@ _Last updated: 2026-12-26 22:28 NPT · Source: merolagani.com · 309 companies r
 | [SANVI](https://merolagani.com/CompanyDetail.aspx?symbol=SANVI)       | Medium           | Hydro Power                  |   484.8  |             1 |     -1    |
 | [SIKLES](https://merolagani.com/CompanyDetail.aspx?symbol=SIKLES)     | Medium           | Hydro Power                  |   507.9  |             1 |     12.71 |
 | [USHEC](https://merolagani.com/CompanyDetail.aspx?symbol=USHEC)       | Medium           | Hydro Power                  |   532    |             1 |     15    |
-| [SAPDBL](https://merolagani.com/CompanyDetail.aspx?symbol=SAPDBL)     | Medium           | Development Bank Limited     |   537    |             1 |      3    |
 | [NUBL](https://merolagani.com/CompanyDetail.aspx?symbol=NUBL)         | Medium           | Microfinance                 |   543    |             1 |      5    |
 | [MSHL](https://merolagani.com/CompanyDetail.aspx?symbol=MSHL)         | Medium           | Hydro Power                  |   545    |             1 |     15    |
 | [NABIL](https://merolagani.com/CompanyDetail.aspx?symbol=NABIL)       | Medium           | Commercial Banks             |   555    |             1 |      5    |
@@ -227,6 +226,7 @@ _Last updated: 2026-12-26 22:28 NPT · Source: merolagani.com · 309 companies r
 | [EDBL](https://merolagani.com/CompanyDetail.aspx?symbol=EDBL)         | Medium           | Development Bank Limited     |   528.5  |             0 |     -1    |
 | [NABBC](https://merolagani.com/CompanyDetail.aspx?symbol=NABBC)       | Medium           | Development Bank Limited     |   533    |             0 |     -1    |
 | [APHL](https://merolagani.com/CompanyDetail.aspx?symbol=APHL)         | Medium           | Hydro Power                  |   534.9  |             0 |     -1    |
+| [SAPDBL](https://merolagani.com/CompanyDetail.aspx?symbol=SAPDBL)     | Medium           | Development Bank Limited     |   537    |             0 |      3    |
 | [NLICL](https://merolagani.com/CompanyDetail.aspx?symbol=NLICL)       | Medium           | Life Insurance               |   550.1  |             0 |     14    |
 | [KHPL](https://merolagani.com/CompanyDetail.aspx?symbol=KHPL)         | Medium           | Hydro Power                  |   553    |             0 |     -1    |
 | [RSDC](https://merolagani.com/CompanyDetail.aspx?symbol=RSDC)         | Medium           | Microfinance                 |   563    |             0 |     -1    |
